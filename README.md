@@ -21,7 +21,7 @@ $adres->label();     // "Kalverstraat 1, 1012NX Amsterdam"
 - Webhooks ontvangen met handtekeningcontrole en Laravel-events
 - Nette exceptions per foutsoort
 
-Ondersteunt PHP 8.2+ en Laravel 12 en 13.
+Ondersteunt PHP 8.3+ en Laravel 12 en 13.
 
 ## Installatie
 

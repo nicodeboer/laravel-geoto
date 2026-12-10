@@ -8,5 +8,6 @@
 - `DutchAddress` validation rule (nl/en messages, fail-open by default).
 - Webhook receiver: signature middleware, `Route::geotoWebhooks()` and events.
 - Lookup cache per API key, typed exceptions, retries on 5xx/connection errors.
-- Supports PHP 8.2+ with Laravel 12 and 13. Laravel 11 is not supported: it no
-  longer receives security fixes and Composer blocks its releases by default.
+- Supports PHP 8.3+ with Laravel 12 and 13. PHP 8.2 and Laravel 11 are not
+  supported: neither receives security fixes any more, and Composer blocks
+  Laravel 11 releases by default.
