@@ -1,10 +1,24 @@
 {
     "name": "geoto/laravel",
     "description": "Laravel client for the Geoto API: validated Dutch addresses (BAG) by postcode + huisnummer, autocomplete, reverse geocoding, building details, batch validation, change feed and webhooks.",
-    "keywords": ["laravel", "geoto", "bag", "postcode", "adres", "address", "netherlands", "geocoding"],
+    "keywords": [
+        "laravel",
+        "geoto",
+        "bag",
+        "postcode",
+        "adres",
+        "address",
+        "netherlands",
+        "geocoding"
+    ],
     "type": "library",
     "license": "MIT",
     "homepage": "https://geoto.nl",
+    "support": {
+        "issues": "https://github.com/nicodeboer/laravel-geoto/issues",
+        "source": "https://github.com/nicodeboer/laravel-geoto",
+        "docs": "https://geoto.nl/documentatie#laravel"
+    },
     "require": {
         "php": "^8.3",
         "guzzlehttp/guzzle": "^7.8",

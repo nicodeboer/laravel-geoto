@@ -1,5 +1,8 @@
 # Geoto for Laravel
 
+[![Tests](https://github.com/nicodeboer/laravel-geoto/actions/workflows/tests.yml/badge.svg)](https://github.com/nicodeboer/laravel-geoto/actions/workflows/tests.yml)
+[![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
+
 Gevalideerde Nederlandse adressen in je Laravel-app, rechtstreeks uit de BAG via de [Geoto API](https://geoto.nl).
 Postcode + huisnummer erin, een compleet adres met coördinaten eruit.
 
@@ -255,6 +258,17 @@ Http::fake([
 
 Zet in `phpunit.xml` ook `GEOTO_CACHE_TTL=0`, of gebruik de `array`-cache.
 
+## Bijdragen
+
+Issues en pull requests zijn welkom op [GitHub](https://github.com/nicodeboer/laravel-geoto). Draai de tests met:
+
+```bash
+composer install
+vendor/bin/phpunit
+```
+
+Vond je een beveiligingsprobleem? Meld het dan niet in een publiek issue, maar via een [private security advisory](https://github.com/nicodeboer/laravel-geoto/security/advisories/new).
+
 ## Licentie
 
-MIT
+Open source onder de [MIT-licentie](LICENSE). Je mag de package vrij gebruiken, aanpassen en verspreiden, ook in commerciële projecten. Voor de Geoto API zelf gelden de [algemene voorwaarden van Geoto](https://geoto.nl/algemene-voorwaarden).

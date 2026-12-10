@@ -1,5 +1,10 @@
 # Changelog
 
+## Unreleased
+
+- Moved to its own repository, nicodeboer/laravel-geoto (from the Geoto monorepo).
+- MIT licence as a top-level `LICENSE` file; GitHub Actions test matrix; `.gitattributes` keeps tests out of the dist archive.
+
 ## 1.0.0 — 2026-12-10
 
 - First release: address lookup, details, autocomplete, reverse geocoding,
